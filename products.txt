@@ -1,0 +1,12 @@
+SKU-101;Mechanical Keyboard;Peripherals;4590.00
+SKU-102;Wireless Mouse;Peripherals;2150.50
+SKU-103;USB-C Hub;Accessories;1890.00
+SKU-104;27-inch Monitor;Displays;19990.00
+SKU-105;Desk Lamp;Lighting;1450.00
+SKU-102;Wireless Mouse Duplicate;Peripherals;2150.50
+SKU-106;Gaming Headset;Audio;5290.00
+BROKEN_LINE_WITHOUT_ENOUGH_FIELDS;Mouse;Peripherals
+SKU-107;Webcam FullHD;Peripherals;3490.00
+SKU-108;Studio Microphone;Audio;7800.00
+SKU-109;Monitor Arm;Accessories;-500.00
+SKU-110;Laptop Stand;Accessories;1650.00
